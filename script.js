@@ -104,7 +104,7 @@ function renderProfile(user) {
         <div class="profile-desc">
             ${renderProfileRow("field.svg", "Field", user.field)}
             ${renderProfileRow("email.svg", "Email", user.email)}
-            <a href="assets/TristanCaiResume2026 (1).pdf"> ${renderProfileRow("resume.svg", "Resume", user.resume)} </a>
+            <a style="text-decoration:none;" href="assets/resume/TristanCaiResume2026 (1).pdf"> ${renderProfileRow("resume.svg", "Resume", user.resume)} </a>
         </div>
     `;
 }
