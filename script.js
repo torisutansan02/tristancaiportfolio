@@ -102,11 +102,9 @@ function renderProfile(user) {
         <img src="${user.profile_picture}" class="profile-large" />
         <h2 class="profile-name">${user.name}</h2>
         <div class="profile-desc">
-            ${renderProfileRow("birth.svg", "Date Of Birth", formatDate(user.date_of_birth))}
             ${renderProfileRow("field.svg", "Field", user.field)}
             ${renderProfileRow("email.svg", "Email", user.email)}
-            ${renderProfileRow("phone.svg", "Phone", user.phone_number)}
-            ${renderProfileRow("resume.svg", "Resume", user.resume)}
+            <a href="assets/TristanCaiResume2026 (1).pdf"> ${renderProfileRow("resume.svg", "Resume", user.resume)} </a>
         </div>
     `;
 }
@@ -121,6 +119,12 @@ function renderProfileRow(icon, label, value) {
             </div>
         </div>
     `;
+}
+
+function renderResumeProfileRow(link) {
+    return `
+        ${renderProfileRow()};
+    `
 }
 
 /*
